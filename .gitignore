@@ -1,0 +1,45 @@
+# --- added by project-init (Android / Gradle) ---
+
+# Gradle
+.gradle/
+build/
+*/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# Local config / secrets (本番 AdMob ID, keystore パス等はここに置きリポジトリ外に)
+local.properties
+*.keystore
+*.jks
+keystore.properties
+
+# Android Studio / IntelliJ（IDE 設定は追跡しない）
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# 公開リポジトリに含めない内部開発ファイル（AIエージェントへの指示・開発ログ）
+.claude/
+CLAUDE.md

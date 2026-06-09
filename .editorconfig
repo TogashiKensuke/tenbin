@@ -1,0 +1,21 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{kt,kts}]
+# 長い日本語コメント・SQL 文字列があるため行長制限は無効化
+max_line_length = off
+# ファイル名と単一トップレベル宣言名の一致強制は無効（拡張関数ファイル等のため）
+ktlint_standard_filename = disabled
+# @Composable は PascalCase、@Test は underscore 命名を使うため function-naming の対象外にする
+# （通常の関数には function-naming を効かせたまま）
+ktlint_function_naming_ignore_when_annotated_with = Composable,Test
+
+[*.{yml,yaml,json,md}]
+indent_size = 2
